@@ -12,8 +12,9 @@
     -   Type: go build
     -   Run kind: Package
     -   Package path: `github.com/TileDB-Inc/TileDB-Go`
+    -   Output directory: `/path/to/TileDB-Go/build` (useful for manually cleaning up after builds) 
     -   Environment: `CGO_CFLAGS=-I/path/to/TileDB/dist/include` and `CGO_LDFLAGS=-L/path/to/TileDB/dist/lib`
-    -   Go tool arguments: `-i`
+    -   Go tool arguments: empty
 6.  Run the build configuration.
 
 ## Running the tests
